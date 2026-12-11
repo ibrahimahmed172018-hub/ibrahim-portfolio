@@ -6,7 +6,7 @@ import { Footer } from "@/components/layout/Footer";
 import { HeroSection } from "@/components/sections/HeroSection";
 import { AboutSection } from "@/components/sections/AboutSection";
 import { SkillsSection } from "@/components/sections/SkillsSection";
-import { ProjectsSection } from "@/components/sections/ProjectsSection";
+import { ProjectsJourney3D } from "@/components/sections/ProjectsJourney3D";
 import { TechStackSection } from "@/components/sections/TechStackSection";
 import { LearningSection } from "@/components/sections/LearningSection";
 import { ValuePropsSection } from "@/components/sections/ValuePropsSection";
@@ -46,7 +46,7 @@ export default function Home() {
         <HeroSection onOpenResume={() => setResumeOpen(true)} />
         <AboutSection />
         <SkillsSection />
-        <ProjectsSection />
+        <ProjectsJourney3D />
         <TechStackSection />
         <LearningSection />
         <ValuePropsSection />
