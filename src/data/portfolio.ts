@@ -61,8 +61,8 @@ export const PORTFOLIO_DATA = {
     email: "ibrahimahmed172018@gmail.com",
     github: "https://github.com/ibrahimahmed172018-hub",
     linkedin: "https://www.linkedin.com/in/ebrahim-abd-el-ghany-56518b389",
-    whatsapp: "https://wa.me/201023678882",
-    phone: "+201023678882",
+    whatsapp: "https://wa.me/201043595656",
+    phone: "+201043595656",
     twitter: "",
     status: "Open for Internships & AI/Backend Engineering Roles",
     languages: [
